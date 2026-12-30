@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SharePlate Campus</title>
+  <meta name="description" content="A student prototype for selling surplus canteen food at Universiti Malaya and tracking the waste it prevents.">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <!-- Optional web fonts. Without internet the page falls back to system fonts. -->
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="demo-bar">Student prototype. Stock, orders and payments are simulated on this device.</p>
+
+  <header class="top">
+    <a class="brand" href="#/" aria-label="SharePlate Campus home">
+      <img src="assets/images/logo.svg" alt="" width="38" height="38">
+      <span>SharePlate <b>Campus</b></span>
+    </a>
+    <nav id="nav" aria-label="Main"></nav>
+    <div class="top-end">
+      <div class="switch" role="group" aria-label="Choose a view">
+        <a id="modeBuyer" href="#/packs">Buyer</a>
+        <a id="modeStall" href="#/stall">Stall</a>
+      </div>
+      <button id="cartBtn" class="cart-btn" data-act="cart"></button>
+    </div>
+  </header>
+
+  <!-- script.js draws the current page in here -->
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div>
+      <strong>SharePlate Campus</strong>
+      <p>Surplus Canteen Food Sales and Waste Tracking Web-App Prototype</p>
+    </div>
+    <p>WIX2002 Project Management<br>Universiti Malaya, Semester 1 2026/2027</p>
+    <button class="btn line-light" data-act="reset-ask">Reset demo data</button>
+  </footer>
+
+  <dialog id="dlg"></dialog>
+  <div id="toast" popover="manual" role="status"></div>
+
+  <noscript><p style="padding:2rem">SharePlate Campus needs JavaScript turned on.</p></noscript>
+  <script src="qr.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
