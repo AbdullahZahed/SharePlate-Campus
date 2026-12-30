@@ -1,4 +1,4 @@
-# SharePlate Campus
+# SharePlate  ampus
 
 **Surplus Canteen Food Sales and Waste Tracking Web-App Prototype**
 
@@ -6,7 +6,7 @@ SharePlate Campus helps a university canteen stall sell the food it has left at 
 
 This is a student project for **WIX2002 Project Management** at **Universiti Malaya**, Semester 1 2026/2027.
 
-> **This is a frontend prototype.** Orders, payments, stock and pickups are simulated in your browser. There is no server, no real payment, and no connection to a real UM canteen stall.
+> **This is a frontend prototype.** Orders, payments, stock and pickups are simulated in your browser.  There is no server, no real payment, and no connection to a real UM canteen stall.
 
 ![SharePlate Campus home page](assets/screenshots/home.png)
 
